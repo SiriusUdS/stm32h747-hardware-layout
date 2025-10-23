@@ -18,6 +18,7 @@
 ## About
 
 This repository contains all the code that is specific for the STM32H747 chip at the hardware layout layer.  
+It also contains the pinout and the memory mapping macros. This also includes all relevant hardware information about the processor that do not belong in the HAL.  
 The following README sections need to be updated when we will have the information to update them:
 - [Project Structure](#project-structure)
 - [Requirements](#requirements)
